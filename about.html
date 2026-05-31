@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | Nan Power</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo-img {
+    height: 70px;
+    width:auto;
+    margin-right: 10px;
+}
+
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#19b84a;
+}
+nav a.active{
+color:#19b84a;
+font-weight:bold;
+border-bottom:2px solid #19b84a;
+}
+
+.nav-btn{
+border:2px solid #19b84a;
+padding:10px 18px;
+border-radius:8px;
+color:#19b84a;
+text-decoration:none;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+background:#19b84a;
+color:white;
+}
+
+/* PAGE HEADER */
+
+.page-header{
+background:#e8f3e3;
+padding:60px 0;
+text-align:center;
+}
+
+.page-header h1{
+font-size:36px;
+color: #0edf38;
+}
+
+/* ABOUT SECTION */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.about-section{
+padding:80px 0;
+}
+
+.about-content{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.about-image img{
+width:100%;
+border-radius:8px;
+}
+
+.about-text h3{
+font-size:26px;
+margin-bottom:15px;
+color: #2ecc71;
+}
+
+.about-text p{
+color:#555;
+line-height:1.6;
+}
+
+/* MISSION VISION */
+
+.mission-section{
+background:#e8f3e3;
+padding:70px 0;
+}
+
+.mission-grid{
+display:flex;
+gap:40px;
+}
+
+.mission-box{
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.mission-box h3{
+color:#2ecc71;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+background:#2ecc71;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#27ae60;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.about-content{
+flex-direction:column;
+}
+
+.mission-grid{
+flex-direction:column;
+}
+
+}
+
+/* FOOTER */
+
+footer{
+background:#0c1b2a;
+color:white;
+padding:50px 0;
+margin-top:80px;
+}
+
+.footer-container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.footer-col{
+flex:1;
+padding-left: 40px;
+}
+
+.footer-col h3{
+margin-bottom:15px;
+}
+.footer-col ul{
+list-style:none;
+padding:20px;
+}
+
+.footer-col ul li{
+margin-bottom:8px;
+}
+
+.footer-col ul li a{
+color:#ddd;
+text-decoration:none;
+}
+
+.footer-bottom{
+text-align:center;
+margin-top:30px;
+border-top:1px solid rgba(255,255,255,0.2);
+padding-top:20px;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+<header>
+
+<div class="logo">
+    <img src="logo.png" alt="NanPower Logo" class="logo-img">
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="offerings.html">Products</a>
+<a href="contact.php">Contact</a>
+</nav>
+
+<a class="nav-btn" href="admin_auth.html">Login/Register</a>
+
+</header>
+
+
+
+<!-- PAGE TITLE -->
+
+<section class="page-header">
+
+<h1>Powering Bangladesh with Reliable Energy Solutions Since Day One</h1>
+
+</section>
+
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+<div class="container">
+
+<div class="about-content">
+
+<div class="about-image">
+
+<img src="Nanpower-about.png">
+
+</div>
+
+
+<div class="about-text">
+
+<h3>Reliable Power Solutions</h3>
+
+<p>
+Nan Power provides advanced inverter and energy storage solutions designed to deliver uninterrupted electricity for homes and businesses.
+</p>
+
+<p>
+Our technology focuses on efficiency, reliability, and sustainability, helping customers reduce energy costs and improve power stability.
+</p>
+
+<a href="contact.php" class="btn">Contact Us</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- MISSION & VISION -->
+
+<section class="mission-section">
+
+<div class="container">
+
+<div class="mission-grid">
+
+<div class="mission-box">
+
+<h3>Our Mission</h3>
+
+<p>
+To deliver high-quality inverter and energy storage systems that eliminate power disruptions, reduce electricity costs and give our clients the confidence of knowing their power supply is always in safe hands.
+</p>
+
+</div>
+
+
+<div class="mission-box">
+
+<h3>Our Vision</h3>
+
+<p>
+To be Bangladesh's leading provider of clean, reliable energy solutions — powering every home, business, and community with technology that is efficient, affordable and built for the future.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-container">
+
+<div class="footer-col">
+<h3>Nanpower</h3>
+<p>
+Delivering advanced inverter and energy storage technology for homes and industries.
+</p>
+</div>
+
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="offerings.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.php">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h3>Contact</h3>
+<p>Email: info@nanpower.com</p>
+<p>Phone: 01711994524</p>
+<p>Address: 6th Floor, House #320, Road #21, Mohakhali DOHS, Dhaka</p>
+</div>
+</div>
+
+<div class="footer-bottom">
+© 2026 Nanpower Energy. All rights reserved.
+</div>
+
+</footer>
+
+
+
+</body>
+
+</html>

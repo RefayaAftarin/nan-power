@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NanPower Energy</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo-img {
+    height: 70px;
+    width:auto;
+    margin-right: 10px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#19b84a;
+}
+nav a.active{
+color:#19b84a;
+font-weight:bold;
+border-bottom:2px solid #19b84a;
+}
+
+.nav-btn{
+border:2px solid #19b84a;
+padding:10px 18px;
+border-radius:8px;
+color:#19b84a;
+text-decoration:none;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+background:#19b84a;
+color:white;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:#f3f3f3;
+}
+
+.hero p:first-child{
+color:#444;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:48px;
+color:#19b84a;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#19b84a;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#148c39;
+}
+
+
+/* SECTION TITLE */
+
+.section-title{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+}
+
+.section-title h2{
+font-size:36px;
+color:#19b84a;
+max-width:750px;
+}
+
+
+
+
+/* CARD GRID */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+padding:0 80px 100px 80px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.07);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card-img{
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:330px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.card:hover img{
+transform:scale(1.07);
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+color:#19b84a;
+margin-bottom:12px;
+font-size:22px;
+}
+
+.card-content p{
+color:#555;
+line-height:1.6;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:1000px){
+
+.cards{
+grid-template-columns:1fr;
+padding:40px;
+}
+
+.section-title{
+flex-direction:column;
+gap:20px;
+padding:40px;
+}
+
+header{
+padding:20px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+}
+
+/* WHY SECTION */
+
+.why-section{
+display:flex;
+align-items:center;
+gap:60px;
+margin:80px 0;
+flex-wrap:wrap;
+}
+
+.why-text{
+flex:1;
+padding-left:40px;
+}
+
+.why-text h2{
+color:#11b015;
+font-size:40px;
+margin-bottom:30px;
+}
+
+.why-text h3{
+font-size:24px;
+margin-top:25px;
+}
+
+.why-text p{
+line-height:1.7;
+}
+
+.why-img{
+flex:1;
+}
+
+.why-img img{
+width:100%;
+border-radius:12px;
+}
+
+/* GREEN SECTION */
+
+.green-section{
+background:#e8f3e3;
+padding:70px ;
+}
+
+.green-flex{
+display:flex;
+gap:60px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.green-flex img{
+width:100%;
+border-radius:12px;
+}
+
+.green-text{
+flex:1;
+padding: 40px;
+
+}
+
+.green-text h2{
+color:#11b015;
+font-size:40px;
+margin-bottom:20px;
+}
+
+.green-text p{
+line-height:1.7;
+margin-bottom:15px;
+}
+
+.green-text a{
+color:#11b015;
+font-weight:bold;
+text-decoration:none;
+}
+
+/* TESTIMONIAL */
+
+.testimonial{
+background:#f3f8ef;
+padding:80px 0;
+}
+
+.testimonial-container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+.section-title{
+text-align:center;
+font-size:40px;
+color:#11b015;
+margin-bottom:40px;
+}
+.testimonial-box{
+flex:1;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.testimonial-box p{
+font-style:italic;
+line-height:1.7;
+}
+
+.client{
+display:flex;
+align-items:center;
+margin-top:20px;
+gap:15px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0c1b2a;
+color:white;
+padding:50px 0;
+margin-top:80px;
+}
+
+.footer-container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.footer-col{
+flex:1;
+padding-left: 40px;
+}
+
+.footer-col h3{
+margin-bottom:15px;
+}
+
+.footer-col ul{
+list-style:none;
+padding:20px;
+}
+
+.footer-col ul li{
+margin-bottom:8px;
+}
+
+.footer-col ul li a{
+color:#ddd;
+text-decoration:none;
+}
+
+.footer-bottom{
+text-align:center;
+margin-top:30px;
+border-top:1px solid rgba(255,255,255,0.2);
+padding-top:20px;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<header>
+
+<div class="logo">
+    <img src="logo.png" alt="NanPower Logo" class="logo-img">
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="offerings.html">Products</a>
+<a href="contact.php">Contact</a>
+</nav>
+
+<a class="nav-btn" href="admin_auth.html">Login/Register</a>
+
+</header>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<p>
+Providing advanced energy storage and inverter solutions for reliable and efficient clean power.
+</p>
+<h1>
+    Nanpower : Smart Energy Solutions for a Sustainable Future
+</h1>
+
+<p>
+We are committed to delivering innovative energy storage and inverter technologies that address the growing demand for clean, reliable, and sustainable energy solutions.
+</p>
+<a href="contact.php" class="btn">Explore Solutions</a>
+
+</section>
+
+
+
+<!-- TITLE -->
+<h2 class="section-title">
+Efficient Power for Every Space with Smart Inverters and Advanced Energy Storage Systems
+</h2>
+
+
+
+
+<!-- CARD SECTION -->
+
+<section class="cards">
+
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<div class="card-img">
+<img src="Nanpower-Rsidential.png">
+</div>
+
+<div class="card-content">
+
+<h3>Residential Inverter Solutions</h3>
+
+<p>
+Ensure uninterrupted power for your home with high-performance inverter systems designed for safety, efficiency, and long-lasting backup.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<div class="card-img">
+<img src="Nanpower-EnergyStorage.png">
+</div>
+
+<div class="card-content">
+
+<h3>Energy Storage Systems</h3>
+
+<p>
+Store excess energy and use it whenever you need it. Our advanced battery storage solutions provide dependable backup power and smart energy management.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<div class="card-img">
+<img src="Nanpower-Commercial.png">
+</div>
+
+<div class="card-content">
+
+<h3>Commercial & Industrial Power Solutions</h3>
+
+<p>
+Keep your business running without interruption with scalable inverter and energy storage technologies for offices, factories, and industrial facilities.
+</p>
+
+</div>
+
+</div>
+
+
+</section>
+<!-- WHY NANPOWER -->
+
+<div class="why-section">
+
+<div class="why-text">
+
+<h2>Why Nanpower Stands Apart in Modern Energy Technology</h2>
+
+<h3>Advanced and Reliable Technology</h3>
+<p>
+Nanpower uses high-performance inverter and battery systems engineered for long-lasting reliability and stable output.
+</p>
+
+<h3>Designed Around Your Energy Needs</h3>
+<p>
+Our solutions are tailored for homes, offices and industrial environments with scalable energy storage.
+</p>
+
+<h3>Future-Ready and Sustainable</h3>
+<p>
+Solar compatibility and intelligent energy management provide sustainable power solutions for the future.
+</p>
+
+</div>
+
+<div class="why-img">
+<img src="Nanpower-Why nan.png">
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- GREEN ENERGY SECTION -->
+
+<section class="green-section">
+
+<div class="container green-flex">
+
+<div>
+<img src="nanpower-powering more.png">
+</div>
+
+<div class="green-text">
+
+<h2>Powering a More Reliable and Sustainable Future</h2>
+
+<p>
+At Nanpower, we specialize in advanced inverter and energy storage technology designed to keep homes, businesses and industries running without interruption.
+</p>
+
+<p>
+Our products combine innovation, efficiency and reliability to deliver stable power whenever and wherever it is needed.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- TESTIMONIAL -->
+
+<section class="testimonial">
+
+<div class="container">
+
+<h2 class="section-title">What Our Clients Say About Us</h2>
+
+<div class="testimonial-container">
+
+<div class="testimonial-box">
+
+<p>
+“Switching to their inverter system was the best decision for our home. We haven't faced a single power outage issue since installation.”
+</p>
+
+<div class="client">
+
+<div>
+<strong>Dr. Arman Virex</strong><br>
+Chief Energy Storage Architect
+</div>
+</div>
+
+</div>
+
+<div class="testimonial-box">
+
+<p>
+“Their energy storage solution transformed how we manage power at our facility. Reliable and efficient.”
+</p>
+
+<div class="client">
+<div>
+<strong>Elena Kairoth</strong><br>
+Director of Intelligent Power Systems
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-container">
+
+<div class="footer-col">
+<h3>Nanpower</h3>
+<p>
+Delivering advanced inverter and energy storage technology for homes and industries.
+</p>
+</div>
+
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="offerings.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.php">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h3>Contact</h3>
+<p>Email: info@nanpower.com</p>
+<p>Phone: 01711994524</p>
+<p>Address: 6th Floor, House #320, Road #21, Mohakhali DOHS, Dhaka</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 Nanpower Energy. All rights reserved.
+</div>
+
+</footer>
+
+
+</body>
+</html>
